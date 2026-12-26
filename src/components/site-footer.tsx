@@ -76,7 +76,7 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-primary-foreground/10">
         <div className="container-page flex flex-col gap-3 py-6 text-xs text-primary-foreground/60 md:flex-row md:items-center md:justify-between">
-          <p>(c) {new Date().getFullYear()} Ontario College of Family Physicians. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Ontario College of Family Physicians. All rights reserved. Independent portfolio redesign concept — not affiliated with or endorsed by the OCFP.</p>
           <div className="flex flex-wrap gap-4">
             <a href="#" className="hover:text-teal-soft">Privacy</a>
             <a href="#" className="hover:text-teal-soft">Terms</a>
