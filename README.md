@@ -346,3 +346,7 @@ ontario-college-of-family-physicians/
 This is a portfolio-scale front-end redesign concept, not a production OCFP system. Content and resource data are represented in the client application, and the project does not include a production CMS, member database, event-registration backend, authentication system, payment processing, or live integration with official OCFP services.
 
 The project is intended to demonstrate **information architecture, healthcare-association UX, responsive interface design, route organization, interactive resource discovery, and production-style static deployment** within a modern React application.
+
+## Licence
+
+No licence file is included, so no licence to reuse this code is granted.
